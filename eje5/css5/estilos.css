@@ -1,0 +1,10 @@
+.campo {
+    background-color: lightyellow;
+    padding: 5px;
+}
+
+.condiciones {
+    color: darkgreen;
+    background-color: lightblue;
+    padding: 10px;
+}
